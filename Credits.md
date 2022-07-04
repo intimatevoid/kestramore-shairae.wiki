@@ -1,1 +1,0 @@
-[The Shai'Rae](https://www.dndbeyond.com/races/645562-shairae-k) are a race from the [Kestramore homebrew setting](https://www.worldanvil.com/w/kestramore-autumnw1nds) by [Autumn_Winds on dndbeyond](https://www.dndbeyond.com/members/Autumn_Winds). Reproduced with permission.
