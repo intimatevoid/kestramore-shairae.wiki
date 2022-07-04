@@ -1,1 +1,1 @@
-Welcome to the kestramore-shairae wiki!
+[The Shai'Rae](https://imgur.com/a/eiFwftb) are a race for the [Kestramore 5e homebrew setting](https://www.worldanvil.com/w/kestramore-autumnw1nds) by [Autumn_Winds on dndbeyond](https://www.dndbeyond.com/members/Autumn_Winds). Reproduced with permission.
